@@ -1,0 +1,29 @@
+body {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  font-size: 25px;
+}
+
+/* Hide number input arrows - WebKit browsers (Chrome, Safari, Edge, Opera) */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide number input arrows - Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+
+#chips-parent{
+  display: flex ;
+  overflow-x: auto;
+  gap: 5px;
+  padding-bottom: 10px;
+}
